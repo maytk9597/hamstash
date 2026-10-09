@@ -1,0 +1,53 @@
+name: expense_tracker
+description: Expense tracking app with Excel import/export.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.0.0
+  drift: ^2.26.0
+  drift_flutter: ^0.2.4
+  intl: ^0.20.2
+  material_symbols_icons: ^4.2960.0
+  flutter_svg: ^2.3.0
+  shared_preferences: ^2.5.6
+  # Added in the next steps:
+  # excel, csv, file_picker, share_plus, path_provider, fl_chart
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  drift_dev: ^2.26.0
+  build_runner: ^2.4.15
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Fredoka
+      fonts:
+        - asset: assets/fonts/Fredoka-Variable.ttf
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito-Variable.ttf
+
+# Regenerate with: dart run flutter_launcher_icons
+# assets/icon/app_icon.png is rendered from assets/images/hamstash_icon.svg
+# without its rounded-corner clip (the OS applies its own icon shape).
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/app_icon.png
+  remove_alpha_ios: true
+  adaptive_icon_background: "#FFE08A"
+  adaptive_icon_foreground: assets/icon/app_icon.png
